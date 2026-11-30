@@ -1,1 +1,9 @@
-Halo, saya sedang belajar Git! 
+Halo, saya sedang belajar Git!
+
+Saya sudah berhasil:
+1. Menginstal Git.
+2. Membuat repository.
+3. Melakukan commit.
+4. Menghubungkan Git dengan GitHub.
+
+Saya siap belajar programming!
